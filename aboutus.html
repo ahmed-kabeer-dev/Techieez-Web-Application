@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techieez</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="Images/logo.png" width="125px"></a>
+            </div>
+            <nav>
+                <ul id="menuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.php">Products</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                    <li><a href="account.php">Account</a></li>
+                    <li><a href="admin_login.php">Admin Login</a></li>
+                </ul>
+            </nav>
+            <a href="cart.html"><img src="Images/cart.png" width="30px" height="30px"></a>
+            <img src="Images/menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+
+        <!-- Main Content -->
+        <!-- About Us Heading -->
+    <div class="about-us-header">
+        <h1>About Us</h1>
+    </div>
+    <div class="content-container">
+        <div class="content-left">
+            <p>Welcome to Techieez, your trusted destination for top-notch IT products and accessories. As a start-up fueled by innovation and customer-centric values, we specialize in providing a wide range of high-quality products, including Laptops, Branded PCs, Computer Accessories, and Peripherals.</p><br>
+            <p>Our journey began with humble roots, operating through social media platforms and in-store sales. While this helped us establish a loyal customer base, we recognized the need to expand and adapt to the growing digital marketplace. This realization inspired us to create a dedicated e-commerce platform that enhances customer accessibility, simplifies shopping, and bridges the gap between our physical store and the digital world.</p><br>
+            <p>Our Major priority is to build and maintain customer relationships by providing the best value, high-quality products, and outstanding service. Today, we offer a variety of IT products to serve all your computer needs with an outstanding range of Notebooks, Branded PCs, Printers, Computer Accessories & Peripherals in its portfolio. “Laptop.lk” is comprised of the world’s leading IT brands such as HP, Asus, Dell, Lenovo, and Acer to name a few. Our display layout is designed and branded to precise specification by each of the relevant manufacturers.</p><br>
+            <p>Thank you for choosing Techieez as your tech partner. Together, let’s explore the possibilities and make technology work for you!</p>
+        </div>
+        <div class="content-right">
+            <img src="Images/about.jpg" alt="Vertical image">
+        </div>
+    </div>
+
+    <!-- Images with Headings -->
+    <div class="product-section">
+        <div class="product-item">
+            <h3>Commercial Notebooks</h3>
+            <div class="underline"></div>
+            <img src="Images/ab1.webp" alt="Commercial Notebooks">
+        </div>
+        <div class="product-item">
+            <h3>Consumer Notebooks</h3>
+            <div class="underline"></div>
+            <img src="Images/ab2.webp" alt="Consumer Notebooks">
+        </div>
+        <div class="product-item">
+            <h3>Gaming Laptops</h3>
+            <div class="underline"></div>
+            <img src="Images/ab3.webp" alt="Gaming Laptops">
+        </div>
+        <div class="product-item">
+            <h3>Gaming Monitors</h3>
+            <div class="underline"></div>
+            <img src="Images/ab4.webp" alt="Gaming Monitors">
+        </div>
+    </div>    
+     <!-----------footer--------->
+     <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="Images/googleplay.png">
+                        <img src="Images/appstore.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="Images/logof.png">
+                    <p>Eez Your Shopping With Techieez!</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affliate</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                        <li>Youtube</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright 2024 - Techieez. All rights reserved</p>
+        </div>
+    </div>
+    <!-----------Js for toggle menu--------->
+    <script>
+        var menuItems = document.getElementById("menuItems");
+
+        menuItems.style.maxHeight = "0px";
+
+        function menutoggle() {
+            if (menuItems.style.maxHeight == "0px") {
+                menuItems.style.maxHeight = "200px";
+            }
+            else {
+                menuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>
